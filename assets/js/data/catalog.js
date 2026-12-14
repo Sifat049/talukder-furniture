@@ -36,6 +36,7 @@ window.CATEGORIES = {
     { id: 'wardrobes', en: 'Wardrobes & Almirahs', bn: 'ওয়ার্ডরোব ও আলমারি' },
     { id: 'showcases', en: 'Showcases',            bn: 'শোকেস' },
     { id: 'office',    en: 'Office & Study',       bn: 'অফিস ও স্টাডি' },
+     { id: 'shoe-cabinets', en: 'Shoe Cabinets', bn: 'জুতার ক্যাবিনেট' },
     { id: 'storage',   en: 'Bedside & Storage',    bn: 'বেডসাইড ও স্টোরেজ' }
   ],
   decor: [
